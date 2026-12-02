@@ -1,0 +1,397 @@
+{
+  "agents": [
+    {
+      "id": "a1",
+      "name": "Demo Avery"
+    },
+    {
+      "id": "a2",
+      "name": "Demo Blair"
+    },
+    {
+      "id": "a3",
+      "name": "Demo Casey"
+    }
+  ],
+  "queue": {
+    "items": [
+      {
+        "title": "Demo sign-in screen loops",
+        "description": "Sample account returns to the demo sign-in screen after selecting Continue.",
+        "priority": "urgent",
+        "assigned_agent_id": "a2",
+        "id": "t2",
+        "assigned_agent_name": "Demo Blair",
+        "status": "in_progress",
+        "revision": 3,
+        "created_at": "2026-12-01T09:00:00Z",
+        "updated_at": "2026-12-01T09:10:00Z"
+      },
+      {
+        "title": "Sample printer queue stalled",
+        "description": "Fictional office printer queue remains paused after a local test job.",
+        "priority": "high",
+        "assigned_agent_id": "a1",
+        "id": "t1",
+        "assigned_agent_name": "Demo Avery",
+        "status": "open",
+        "revision": 1,
+        "created_at": "2026-12-01T08:00:00Z",
+        "updated_at": "2026-12-01T08:00:00Z"
+      },
+      {
+        "title": "Practice attachment preview",
+        "description": "A sample attachment preview shows a placeholder instead of the mock document.",
+        "priority": "high",
+        "assigned_agent_id": null,
+        "id": "t6",
+        "assigned_agent_name": null,
+        "status": "in_progress",
+        "revision": 2,
+        "created_at": "2026-12-01T13:00:00Z",
+        "updated_at": "2026-12-01T13:05:00Z"
+      },
+      {
+        "title": "Fictional report export is blank",
+        "description": "The synthetic monthly report downloads an empty preview in the practice dataset.",
+        "priority": "normal",
+        "assigned_agent_id": null,
+        "id": "t3",
+        "assigned_agent_name": null,
+        "status": "open",
+        "revision": 1,
+        "created_at": "2026-12-01T10:00:00Z",
+        "updated_at": "2026-12-01T10:00:00Z"
+      },
+      {
+        "title": "Mock device setup request",
+        "description": "Practice device setup was verified using the fictional onboarding checklist.",
+        "priority": "normal",
+        "assigned_agent_id": "a1",
+        "id": "t5",
+        "assigned_agent_name": "Demo Avery",
+        "status": "closed",
+        "revision": 4,
+        "created_at": "2026-12-01T12:00:00Z",
+        "updated_at": "2026-12-01T12:15:00Z"
+      },
+      {
+        "title": "Synthetic workspace invite",
+        "description": "A practice workspace invitation needed a corrected destination label.",
+        "priority": "normal",
+        "assigned_agent_id": "a2",
+        "id": "t8",
+        "assigned_agent_name": "Demo Blair",
+        "status": "resolved",
+        "revision": 3,
+        "created_at": "2026-12-01T15:00:00Z",
+        "updated_at": "2026-12-01T15:10:00Z"
+      },
+      {
+        "title": "Sandbox notification preference",
+        "description": "A mock notification preference needed an adjustment in the local sandbox.",
+        "priority": "low",
+        "assigned_agent_id": "a3",
+        "id": "t4",
+        "assigned_agent_name": "Demo Casey",
+        "status": "resolved",
+        "revision": 3,
+        "created_at": "2026-12-01T11:00:00Z",
+        "updated_at": "2026-12-01T11:10:00Z"
+      },
+      {
+        "title": "Demo account display label",
+        "description": "Update the display label in a fictional demonstration account.",
+        "priority": "low",
+        "assigned_agent_id": "a3",
+        "id": "t7",
+        "assigned_agent_name": "Demo Casey",
+        "status": "open",
+        "revision": 1,
+        "created_at": "2026-12-01T14:00:00Z",
+        "updated_at": "2026-12-01T14:00:00Z"
+      }
+    ],
+    "total": 8,
+    "page": 1,
+    "page_size": 8,
+    "total_pages": 1,
+    "summary": {
+      "by_status": {
+        "open": 3,
+        "in_progress": 2,
+        "resolved": 2,
+        "closed": 1
+      },
+      "by_priority": {
+        "low": 2,
+        "normal": 3,
+        "high": 2,
+        "urgent": 1
+      },
+      "unassigned_count": 2,
+      "active_count": 5
+    }
+  },
+  "detail": {
+    "ticket": {
+      "title": "Demo sign-in screen loops",
+      "description": "Sample account returns to the demo sign-in screen after selecting Continue.",
+      "priority": "urgent",
+      "assigned_agent_id": "a2",
+      "id": "t2",
+      "assigned_agent_name": "Demo Blair",
+      "status": "in_progress",
+      "revision": 3,
+      "created_at": "2026-12-01T09:00:00Z",
+      "updated_at": "2026-12-01T09:10:00Z"
+    },
+    "comments": [
+      {
+        "id": "c1",
+        "ticket_id": "t2",
+        "ticket_revision": 3,
+        "body": "Reproduced in the local demonstration.\n<script>alert('demo')</script>\nThe markup above is literal test text.",
+        "actor_agent_id": "a2",
+        "actor_name": "Demo Blair",
+        "created_at": "2026-12-01T09:10:00Z"
+      }
+    ],
+    "activity": [
+      {
+        "id": "t2-event-1",
+        "ticket_id": "t2",
+        "ticket_revision": 1,
+        "kind": "created",
+        "actor_agent_id": "a2",
+        "actor_name": "Demo Blair",
+        "created_at": "2026-12-01T09:00:00Z",
+        "changes": [
+          {
+            "field": "title",
+            "from_value": null,
+            "to_value": "Demo sign-in screen loops"
+          },
+          {
+            "field": "description",
+            "from_value": null,
+            "to_value": "Sample account returns to the demo sign-in screen after selecting Continue."
+          },
+          {
+            "field": "priority",
+            "from_value": null,
+            "to_value": "urgent"
+          },
+          {
+            "field": "assigned_agent_id",
+            "from_value": null,
+            "to_value": "a2"
+          },
+          {
+            "field": "status",
+            "from_value": null,
+            "to_value": "open"
+          }
+        ],
+        "comment_id": null
+      },
+      {
+        "id": "t2-event-2",
+        "ticket_id": "t2",
+        "ticket_revision": 2,
+        "kind": "status_changed",
+        "actor_agent_id": "a2",
+        "actor_name": "Demo Blair",
+        "created_at": "2026-12-01T09:05:00Z",
+        "changes": [
+          {
+            "field": "status",
+            "from_value": "open",
+            "to_value": "in_progress"
+          }
+        ],
+        "comment_id": null
+      },
+      {
+        "id": "t2-event-3",
+        "ticket_id": "t2",
+        "ticket_revision": 3,
+        "kind": "commented",
+        "actor_agent_id": "a2",
+        "actor_name": "Demo Blair",
+        "created_at": "2026-12-01T09:10:00Z",
+        "changes": [],
+        "comment_id": "c1"
+      }
+    ],
+    "allowed_transitions": [
+      "open",
+      "resolved"
+    ]
+  },
+  "openDetail": {
+    "ticket": {
+      "title": "Sample printer queue stalled",
+      "description": "Fictional office printer queue remains paused after a local test job.",
+      "priority": "high",
+      "assigned_agent_id": "a1",
+      "id": "t1",
+      "assigned_agent_name": "Demo Avery",
+      "status": "open",
+      "revision": 1,
+      "created_at": "2026-12-01T08:00:00Z",
+      "updated_at": "2026-12-01T08:00:00Z"
+    },
+    "comments": [],
+    "activity": [
+      {
+        "id": "t1-event-1",
+        "ticket_id": "t1",
+        "ticket_revision": 1,
+        "kind": "created",
+        "actor_agent_id": "a1",
+        "actor_name": "Demo Avery",
+        "created_at": "2026-12-01T08:00:00Z",
+        "changes": [
+          {
+            "field": "title",
+            "from_value": null,
+            "to_value": "Sample printer queue stalled"
+          },
+          {
+            "field": "description",
+            "from_value": null,
+            "to_value": "Fictional office printer queue remains paused after a local test job."
+          },
+          {
+            "field": "priority",
+            "from_value": null,
+            "to_value": "high"
+          },
+          {
+            "field": "assigned_agent_id",
+            "from_value": null,
+            "to_value": "a1"
+          },
+          {
+            "field": "status",
+            "from_value": null,
+            "to_value": "open"
+          }
+        ],
+        "comment_id": null
+      }
+    ],
+    "allowed_transitions": [
+      "in_progress"
+    ]
+  },
+  "closedDetail": {
+    "ticket": {
+      "title": "Mock device setup request",
+      "description": "Practice device setup was verified using the fictional onboarding checklist.",
+      "priority": "normal",
+      "assigned_agent_id": "a1",
+      "id": "t5",
+      "assigned_agent_name": "Demo Avery",
+      "status": "closed",
+      "revision": 4,
+      "created_at": "2026-12-01T12:00:00Z",
+      "updated_at": "2026-12-01T12:15:00Z"
+    },
+    "comments": [],
+    "activity": [
+      {
+        "id": "t5-event-1",
+        "ticket_id": "t5",
+        "ticket_revision": 1,
+        "kind": "created",
+        "actor_agent_id": "a1",
+        "actor_name": "Demo Avery",
+        "created_at": "2026-12-01T12:00:00Z",
+        "changes": [
+          {
+            "field": "title",
+            "from_value": null,
+            "to_value": "Mock device setup request"
+          },
+          {
+            "field": "description",
+            "from_value": null,
+            "to_value": "Practice device setup was verified using the fictional onboarding checklist."
+          },
+          {
+            "field": "priority",
+            "from_value": null,
+            "to_value": "normal"
+          },
+          {
+            "field": "assigned_agent_id",
+            "from_value": null,
+            "to_value": "a1"
+          },
+          {
+            "field": "status",
+            "from_value": null,
+            "to_value": "open"
+          }
+        ],
+        "comment_id": null
+      },
+      {
+        "id": "t5-event-2",
+        "ticket_id": "t5",
+        "ticket_revision": 2,
+        "kind": "status_changed",
+        "actor_agent_id": "a1",
+        "actor_name": "Demo Avery",
+        "created_at": "2026-12-01T12:05:00Z",
+        "changes": [
+          {
+            "field": "status",
+            "from_value": "open",
+            "to_value": "in_progress"
+          }
+        ],
+        "comment_id": null
+      },
+      {
+        "id": "t5-event-3",
+        "ticket_id": "t5",
+        "ticket_revision": 3,
+        "kind": "status_changed",
+        "actor_agent_id": "a1",
+        "actor_name": "Demo Avery",
+        "created_at": "2026-12-01T12:10:00Z",
+        "changes": [
+          {
+            "field": "status",
+            "from_value": "in_progress",
+            "to_value": "resolved"
+          }
+        ],
+        "comment_id": null
+      },
+      {
+        "id": "t5-event-4",
+        "ticket_id": "t5",
+        "ticket_revision": 4,
+        "kind": "status_changed",
+        "actor_agent_id": "a1",
+        "actor_name": "Demo Avery",
+        "created_at": "2026-12-01T12:15:00Z",
+        "changes": [
+          {
+            "field": "status",
+            "from_value": "resolved",
+            "to_value": "closed"
+          }
+        ],
+        "comment_id": null
+      }
+    ],
+    "allowed_transitions": [
+      "open"
+    ]
+  }
+}
