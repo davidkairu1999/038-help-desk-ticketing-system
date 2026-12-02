@@ -2,7 +2,7 @@
 
 Project 038 of Project 100, Level 4 — Full-Stack Engineering. A React/TypeScript and FastAPI local support queue with SQLite persistence, fictional agent assignment, controlled status transitions, plain-text comments and atomic activity history.
 
-Local implementation and verification passed: 110 backend tests, 43 frontend tests and eight real full-stack browser tests. Source publication and matching CI are pending. Personal documentation review, walkthrough and independent practice remain pending.
+**Implemented — local verification and source release PASS.** The published application passed 110 backend tests, 43 frontend tests and eight real full-stack browser tests in matching CI. See the [verified release checkpoint](docs/release.md). Personal documentation review, walkthrough and independent practice remain pending.
 
 ## Install and run
 

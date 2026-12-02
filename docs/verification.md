@@ -1,6 +1,6 @@
 # Verification record
 
-Date: **2026-12-02**. All local implementation checks passed; source publication and matching CI remain pending. All agents, tickets and comments are fictional; tests use isolated local databases.
+Date: **2026-12-02**. **Implemented — local verification and source release PASS.** The published application commit has a matching successful CI run. All agents, tickets and comments are fictional; tests use isolated local databases.
 
 | Check | Actual result |
 | --- | --- |
@@ -38,8 +38,13 @@ Coverage measures executed code, not correctness. Dependency audits concern know
 
 | Release evidence | State |
 | --- | --- |
-| Public repository and ownership | Pending |
-| Verified application commit and matching CI | Pending |
-| Portfolio/index integration | Pending; tracked separately in the consolidated batch report |
+| Public repository and ownership | [davidkairu1999/038-help-desk-ticketing-system](https://github.com/davidkairu1999/038-help-desk-ticketing-system), verified public owner and `main` |
+| Verified application commit | [`ff123d4710b6fe77fc22eecff15a2fb816841efe`](https://github.com/davidkairu1999/038-help-desk-ticketing-system/commit/ff123d4710b6fe77fc22eecff15a2fb816841efe); all 53 remote file blobs matched local source/screenshots, with a clean synchronized tree |
+| Matching successful CI | [Full-stack verification — run 46974346832](https://github.com/davidkairu1999/038-help-desk-ticketing-system/actions/runs/46974346832) |
+| Portfolio/index integration | At this application-release checkpoint: pending; tracked separately in the consolidated batch report |
+
+Independent inspection of the completed run and job `143797509943` confirmed successful steps and actual log output: 110 pytest tests in 3.78 seconds, 43 Vitest tests in 2.54 seconds and eight Playwright tests in 11.4 seconds. Logs confirm clean audits, package builds, an installed import outside the source tree and installed-wheel HTTP/restart verification. Frontend CI coverage percentages match the local measurements above. CI checked 15 Python files including the root safeguard script; the local backend check covered 14 files. The 2.24-second frontend and 9.7-second browser timings above describe separate local runs.
+
+CI used Python 3.12.16 and Node 24.22.3; local checks used Python 3.12.14 and Node 24.22.3. The requested pinned HTTPX TestClient stack emits a Starlette deprecation warning recommending httpx2; tests pass and migration remains a maintenance limitation. The run uploaded verification artifact `15657431504`. See [release evidence](release.md) for the verified application revision and subsequent documentation checkpoint distinction.
 
 Personal review, walkthrough and independent SLA/overdue practice remain pending.

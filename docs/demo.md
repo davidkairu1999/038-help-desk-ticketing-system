@@ -22,7 +22,7 @@ Open `http://127.0.0.1:8038`. A fresh seed contains eight tickets and three fict
 6. Open two clients at one revision. Save one, preserve the other's stale field/comment drafts after rejection, then explicitly reload and retry.
 7. Interrupt a save or load, retain drafts and retry. Reload after successful operations to inspect persisted detail/history.
 
-Eight real browser tests passed; see [verification](verification.md) for measured scope. Source publication and matching CI remain pending. Synthetic SLA timestamps and overdue filtering remain unimplemented independent practice.
+Eight real browser tests passed; see [verification](verification.md) for measured scope. The published application and matching CI passed; the [release checkpoint](release.md) records the immutable source revision. Synthetic SLA timestamps and overdue filtering remain unimplemented independent practice.
 
 ## Screenshots
 
